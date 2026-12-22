@@ -2,13 +2,13 @@
 {
     private static void Main(string[] args)
     {
+        Console.WriteLine("Umumiy chikingiz.");
         decimal non = 3.5m;
         decimal shir = 12.00m;
         int taxfif = 10;
         decimal sum = 50.00m;
         decimal foiz = ((non * 4) * taxfif) / 100;
         decimal foiz2 = ((shir * 2) * taxfif) / 100;
-
         Console.WriteLine("Customer: Ali");
         Console.WriteLine($"Bread: {non * 4}");
         Console.WriteLine($"Milk: {shir * 2}");
